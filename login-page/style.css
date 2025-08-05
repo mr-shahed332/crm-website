@@ -1,0 +1,233 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+/* *************Header section************* */
+header {
+  background-color: #fff;
+  color: #444;
+  padding: 10px 0;
+  height: 8vh;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #ddd;
+}
+.logo {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-left: 1.8rem;
+}
+.language {
+  margin-right: 1.8rem;
+  font-size: 1.3rem;
+}
+.language i {
+  cursor: pointer;
+  margin-right: 0.4rem;
+  margin-left: 0.4rem;
+  font-size: 1rem;
+}
+
+/* *************Main content section************* */
+.main-content {
+  display: flex;
+  /* width: 100vw; */
+  /* justify-content: space-between; */
+  height: calc(100vh - 10vh);
+}
+
+/* ***********Designing left side section************* */
+.left {
+  width: 35%;
+  background-color: #fff;
+  /* height: 100%; */
+}
+
+.heading {
+  margin-left: 5rem;
+  margin-top: 2rem;
+}
+
+.heading h1 {
+  font-size: 2.5rem;
+  font-weight: 500;
+}
+.heading p {
+  font-size: 1.2rem;
+  color: #666;
+  margin-top: 10px;
+}
+/* *************Designing form section************* */
+
+.contanair {
+  display: flex;
+  flex-direction: column;
+  justify-content: top;
+  align-items: center;
+  height: 100%;
+}
+
+.login-container {
+  width: 60%;
+  background-color: #fff;
+  padding: 30px;
+  margin-top: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 0 1px rgba(0, 0, 0, 0.1);
+  /* justify-content: center; */
+}
+
+.login-container label {
+  font-size: 1.2rem;
+  font-weight: 500;
+  margin-bottom: 8px;
+  display: block;
+  color: #333;
+}
+
+.login-container input {
+  width: 92%;
+  /* height: 50px; */
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  margin-bottom: 20px;
+}
+
+.btn-primary {
+  width: 100%;
+  padding: 12px;
+  background-color: #1a73e8;
+  border: none;
+  color: white;
+  font-weight: 500;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.separator {
+  text-align: center;
+  color: #999;
+  font-size: 1.3rem;
+  margin: 10px 0;
+  position: relative;
+}
+
+.separator::before,
+.separator::after {
+  content: "";
+  height: 1px;
+  background: #ddd;
+  position: absolute;
+  top: 50%;
+  width: 40%;
+  opacity: 0.4;
+}
+
+.separator::before {
+  left: 0;
+}
+
+.separator::after {
+  right: 0;
+}
+
+.btn-outline {
+  width: 100%;
+  padding: 12px;
+  background-color: white;
+  border: 1px solid #ccc;
+  color: #555;
+  font-size: 1.2rem;
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+  cursor: pointer;
+}
+
+.btn-outline i {
+  width: 18px;
+  height: 18px;
+}
+
+.signup-link {
+  text-align: center;
+  font-size: 1.2rem;
+  margin-top: 15px;
+  color: #555;
+  text-align: center;
+}
+
+.signup-link a {
+  color: #1a73e8;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* *************Designing Right side section************* */
+.main-right {
+  width: 65%;
+  /* padding: 20px; */
+  height: 100%;
+  display: flex;
+  justify-content: space-around;
+}
+
+.image-container {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  /* border-left: 1px solid #ddd; */
+  align-items: center;
+  background-color: #f0f0ff;
+
+}
+
+img {
+  height: 30rem;
+  border-radius: 10px;
+}
+
+.terms {
+  display: flex;
+  /* margin-right: 3rem; */
+  list-style-type: none;
+  /* justify-content: space-between; */
+  margin-right: 1.8rem;
+}
+
+.rights {
+  margin-left: 1.8rem;
+  font-size: 1.2rem;
+  color: #444;
+}
+.terms li {
+  margin: 0 1rem;
+  font-size: 1.2rem;
+  color: #444;
+}
+
+footer {
+  background-color: #fff;
+  /* border-top: 1px solid #ddd; */
+  box-shadow: 0 -1px 0 rgba(0, 0, 0, 0.1);
+  /* color: white; */
+  padding: 10px 0;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+  height: 5vh;
+  display: flex;
+  justify-content: space-between;
+  align-items: top;
+  padding-top: 1.5rem;
+}
